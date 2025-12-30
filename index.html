@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- saved from url=(0093)https://wisdom2.tut.edu.tw/base/10001/course/10112144/content/[Class]A12_1216.html?1767067494 -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=Big5">
+        <title>Lession 12</title>
+        <style>
+            .container {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+                padding: 40px;
+                background-color: rgb(88, 88, 88);
+            }
+
+            .box {
+                background-color: antiquewhite;
+                padding: 40px;
+                text-align: center;
+                border-radius: 12px;
+            }
+            button {
+                margin-top: 10px;
+                padding: 8px 16px;
+                border-radius: 12px;
+                background-color: azure;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h2 style="text-align: center;">JavaScript</h2>
+
+        <div class="container">
+        <!-- javascript &#65533;&#65533;&#65533;&#25221;蝷&#33304;&#65533;&#22695;&#65533;&#65533; -->
+         <div class="box">
+        <h3 id="demo">Text JavaScript</h3>
+        <button onclick="changeText()">Click me</button>
+
+        <script>
+            function changeText() {
+                document.getElementById("demo").innerHTML= "Changed JavaScript"
+            }
+        </script>
+        </div>
+
+        <!-- Java&#65533;&#34430;隞交&#16063;霈&#134210;SS -->
+        <div class="box">
+        <h3 id="demo2">JavaScript can chagne CSS</h3>
+        <button onclick="ChangeText2()">Click me</button>
+        <script>
+            function ChangeText2(){
+                const demo2 = document.getElementById("demo2")
+                demo2.innerHTML="Yes yes yes!"
+                demo2.style.color = "DodgerBlue"
+                demo2.style.fontSize ="32px"
+            }
+        </script>
+        </div>
+
+        <!-- Java憓&#163630;&#65533;&#19326;&#24397;摮&#65533; -->
+         <div class="box">
+         <h3 id="count">雿&#24809;歇蝬&#15300;&#65533;&#22695;&#65533;&#134778;&#65533;嚗&#38793;活</h3>
+         <button onclick="clickGame()">Click me!!</button>
+         <script>
+            let clickcount = 0;
+
+            function clickGame(){
+                clickcount = clickcount+1;
+                document.getElementById("count").innerHTML= "雿&#24809;歇蝬&#15300;&#65533;&#22695;&#65533;&#134778;&#65533; "+ clickcount + " 甈&#65533;";  
+            
+            // 1.&#65533;典&#65533;&#32632;&#65533;&#35739;&#133607; 0-256:
+            // const r = Math.floor(Math.random()*256)
+            // const g = Math.floor(Math.random()*256)
+            // const b = Math.floor(Math.random()*256)
+
+            // 2.&#65533;&#65533;&#38815;葬憿&#35739;&#133607;蝭&#65533;&#65533;&#65533;&#65533; 200 + (0-56):
+            const r = Math.floor(Math.random() * 56) + 200;
+            const g = Math.floor(Math.random() * 36) + 180;
+            const b = Math.floor(Math.random() * 36) + 180;
+
+            // 3.&#65533;&#148484;摰&#26398;&#133607;蟡其蝙&#65533;&#37698;:
+            // const colors = [
+            //     "#FFE4E1", // 瘛箇&#65533;&#65533;
+            //     "#FFFACD", // 瘛⊿&#65533;
+            //     "#E0FFFF", // 瘛箄&#65533;&#65533;
+            //     "#F0FFF0", // 瘛∠&#65533;&#65533;
+            //     "#F5F5DC"  // 蝐唾&#133607;
+            //     ];
+            document.body.style.backgroundColor= `rgb(${r}, ${g}, ${b})`;
+            }
+            
+            </script>
+
+            <button onclick="resetGame()">Reset</button>
+            <script>
+                function resetGame(){
+                    clickcount = 0;
+                    document.getElementById("count").innerHTML="雿&#24809;歇蝬&#15300;&#65533;&#22695;&#65533;&#134778;&#65533;嚗&#38793;活";
+                    document.body.style.background="white";
+                }
+            </script>
+         
+        
+        </div>
+         </div>
+    
+<div class="glasp-extension-toaster" style="display: block; width: 320px; margin: unset; padding: unset; border: unset; border-radius: unset; outline: unset; background-color: unset; box-shadow: unset; position: fixed; top: 40px; right: 24px; z-index: 9999;"><template shadowrootmode="open"><div class="glasp-extension" style="font-family: inherit;"></div></template></div></body><div class="glasp-extension" style="display: block; width: unset; margin: unset; padding: unset; border: unset; border-radius: unset; outline: unset; background-color: unset; box-shadow: unset; position: fixed; bottom: 16px; right: 16px; z-index: 9999;"><div class="glasp-extension" style="font-family: inherit;"></div></div></html>
